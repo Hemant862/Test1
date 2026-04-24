@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 300px; }
+        input { width: 100%; padding: 10px; margin: 10px 0; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background-color: #28a745; color: white; border: none; cursor: pointer; }
+        .error { color: red; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Login</h2>
+        <p>Enter your Username and Password</p>.</p>
+
+        <form method="POST">
+            {% csrf_token %}
+           <lable>
+               Username:
+           </lable>
+            <input type="text" name="user"><br><br>
+
+            <labe>Password:</labe>
+            <input type="password" name="psw" >
+
+            <input type="submit" >
+
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+
+
+        </form>
+    </div>
+</body>
+</html></title>
+</head>
+<body>
+
+</body>
+</html>
